@@ -39,6 +39,12 @@ public class CreneauController {
         return ResponseEntity.ok(creneauService.createPlage(plage));
     }
 
+    @PutMapping("/plages/{id}")
+    @PreAuthorize("hasAnyRole('ADMIN', 'RECEPTIONNISTE')")
+    public ResponseEntity<PlageHoraireDIWA> updatePlage(@PathVariable Long id, @RequestBody PlageHoraireDIWA plage) {
+        return ResponseEntity.ok(creneauService.updatePlage(id, plage));
+    }
+
     @DeleteMapping("/plages/{id}")
     @PreAuthorize("hasAnyRole('ADMIN', 'RECEPTIONNISTE')")
     public ResponseEntity<Void> deletePlage(@PathVariable Long id) {

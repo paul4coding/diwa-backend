@@ -8,8 +8,10 @@ import Tg.OSEOR.DIWA.Backend.repository.atelier.MissionChauffeurRepository;
 import Tg.OSEOR.DIWA.Backend.security.enums.ERole;
 import Tg.OSEOR.DIWA.Backend.security.model.User;
 import Tg.OSEOR.DIWA.Backend.security.repository.UserRepository;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.server.ResponseStatusException;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -95,6 +97,19 @@ public class CreneauService {
     }
 
     public PlageHoraireDIWA createPlage(PlageHoraireDIWA plage) {
+        return plageRepo.save(plage);
+    }
+
+    public PlageHoraireDIWA updatePlage(Long id, PlageHoraireDIWA changes) {
+        PlageHoraireDIWA plage = plageRepo.findById(id)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Plage horaire introuvable"));
+        if (changes.getHeureDebut() == null || changes.getHeureFin() == null
+                || !changes.getHeureDebut().isBefore(changes.getHeureFin())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "L'heure de début doit précéder l'heure de fin");
+        }
+        plage.setHeureDebut(changes.getHeureDebut());
+        plage.setHeureFin(changes.getHeureFin());
+        plage.setOrdre(changes.getOrdre());
         return plageRepo.save(plage);
     }
 

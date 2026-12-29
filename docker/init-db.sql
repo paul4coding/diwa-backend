@@ -1,4 +1,4 @@
-﻿--
+--
 -- PostgreSQL database dump
 --
 
@@ -1679,22 +1679,22 @@ COPY public.affectations_travail (id, create_by, create_date, update_by, update_
 --
 
 COPY public.app_notifications (id, create_by, create_date, update_by, update_date, uuid, expires_at, is_read, message, target_id, title, type, user_id) FROM stdin;
-1	\N	2026-05-10 15:10:38.128568	\N	2026-05-10 15:11:04.366395	230f4699-d927-4a7d-a712-70964b1e47c1	2026-05-17 15:10:38.127427	t	Le chauffeur kokou charles a Ã©tÃ© assignÃ© Ã  votre demande DEM-2026-00003.	0386b053-3fda-4254-a4cc-85a92788aab1	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-4	\N	2026-05-10 15:58:52.532817	\N	2026-05-10 16:06:24.668965	fae3ad6b-1617-4889-a860-fb6b2b0a7a82	2026-05-17 15:58:52.532275	t	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule INCONNU (DEM-2026-00002).	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Nouvelle Mission	NOUVELLE_MISSION	16
-6	\N	2026-05-10 16:07:34.106381	\N	2026-05-10 16:07:43.663991	1693b04f-61b3-44db-9e6d-46da12e46453	2026-05-17 16:07:34.105844	t	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule TG-1450-AW (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Nouvelle Mission	NOUVELLE_MISSION	16
-5	\N	2026-05-10 16:07:34.096308	\N	2026-05-10 16:13:47.938239	ffddda19-e90f-484b-8e58-80f9c4226c0d	2026-05-17 16:07:34.095289	t	Le chauffeur Moov Moov a Ã©tÃ© assignÃ© Ã  votre demande DEM-2026-00001.	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-8	\N	2026-05-10 16:29:17.790944	\N	2026-05-10 16:29:17.790944	c6467150-1661-4bf3-9faa-c1f8b2b1f8fc	2026-05-17 16:29:17.790944	f	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule INCONNU (DEM-2026-00002).	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Nouvelle Mission	NOUVELLE_MISSION	16
-9	\N	2026-05-10 16:39:16.457708	\N	2026-05-10 16:39:16.457708	48b085f9-80ab-43f9-8606-f6f7afe75b57	2026-05-17 16:39:16.453629	f	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule TG-1450-AW (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Nouvelle Mission	NOUVELLE_MISSION	17
-2	\N	2026-05-10 15:10:38.13665	\N	2026-05-10 16:42:18.707435	15ffc5d8-802c-4c29-910b-8a5493104465	2026-05-17 15:10:38.13665	t	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule  (DEM-2026-00003).	0386b053-3fda-4254-a4cc-85a92788aab1	Nouvelle Mission	NOUVELLE_MISSION	15
-11	\N	2026-05-10 18:06:24.589489	\N	2026-05-10 18:06:24.589489	d78b7c4d-1a20-497f-8e19-b262556c6a1c	2026-05-17 18:06:24.58736	f	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule TG-1450-AW (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Nouvelle Mission	NOUVELLE_MISSION	17
-13	\N	2026-05-10 22:02:50.506649	\N	2026-05-10 22:02:56.830133	55506540-b4dd-4c60-a5a0-5ce6ed18541d	2026-05-17 22:02:50.504855	t	Vous avez Ã©tÃ© assignÃ© pour la rÃ©cupÃ©ration du vÃ©hicule  (DEM-2026-00003).	0386b053-3fda-4254-a4cc-85a92788aab1	Nouvelle Mission	NOUVELLE_MISSION	15
-14	\N	2026-05-10 22:02:50.522671	\N	2026-05-11 00:50:32.296368	b8bb03ea-0ecd-4ccb-91fb-4b830f1fb733	2026-05-17 22:02:50.522671	t	Le chauffeur kokou charles est dÃ©sormais en charge de la rÃ©cupÃ©ration de votre vÃ©hicule (DEM-2026-00003).	0386b053-3fda-4254-a4cc-85a92788aab1	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-12	\N	2026-05-10 18:06:24.595127	\N	2026-05-12 13:48:46.240774	89747749-8765-4eda-9b1c-71b666aae40d	2026-05-17 18:06:24.59413	t	Le chauffeur paul paulo est dÃ©sormais en charge de la rÃ©cupÃ©ration de votre vÃ©hicule (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-15	\N	2026-05-15 18:02:50.955337	\N	2026-05-15 18:02:50.955337	2f421c6b-fcce-4b3b-bbee-70d2ed44b974	2026-05-22 18:02:50.952289	f	RÃ©cupÃ©ration vÃ©hicule INCONNU	dcda2805-c18e-4e0d-8052-6dd11e85bb83	Nouvelle Mission	NOUVELLE_MISSION	15
-3	\N	2026-05-10 15:58:52.517644	\N	2026-05-10 15:58:52.517644	6d608455-101d-4171-a623-4e46e8e95fcb	2026-05-17 15:58:52.51459	t	Le chauffeur Moov Moov a Ã©tÃ© assignÃ© Ã  votre demande DEM-2026-00002.	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-7	\N	2026-05-10 16:29:17.772563	\N	2026-05-10 16:29:17.772563	8f933263-e51f-4d6f-b14a-6c1b1c75c8e0	2026-05-17 16:29:17.768999	t	Le chauffeur Moov Moov a Ã©tÃ© assignÃ© Ã  votre demande DEM-2026-00002.	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-10	\N	2026-05-10 16:39:16.473789	\N	2026-05-10 16:39:16.473789	d775a37e-844b-4063-a8cb-e1d723652111	2026-05-17 16:39:16.472762	t	Le chauffeur paul paulo est dÃ©sormais en charge de la rÃ©cupÃ©ration de votre vÃ©hicule (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
-16	\N	2026-05-15 18:02:50.982316	\N	2026-05-15 18:02:50.982316	9768e69a-8b0e-41df-a17f-5d8f8aed88ad	2026-05-22 18:02:50.981652	t	Le chauffeur kokou charles arrive.	dcda2805-c18e-4e0d-8052-6dd11e85bb83	Chauffeur AssignÃ©	CHAUFFEUR_ASSIGNE	8
+1	\N	2026-05-10 15:10:38.128568	\N	2026-05-10 15:11:04.366395	230f4699-d927-4a7d-a712-70964b1e47c1	2026-05-17 15:10:38.127427	t	Le chauffeur kokou charles a été assigné à votre demande DEM-2026-00003.	0386b053-3fda-4254-a4cc-85a92788aab1	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+4	\N	2026-05-10 15:58:52.532817	\N	2026-05-10 16:06:24.668965	fae3ad6b-1617-4889-a860-fb6b2b0a7a82	2026-05-17 15:58:52.532275	t	Vous avez été assigné pour la récupération du véhicule INCONNU (DEM-2026-00002).	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Nouvelle Mission	NOUVELLE_MISSION	16
+6	\N	2026-05-10 16:07:34.106381	\N	2026-05-10 16:07:43.663991	1693b04f-61b3-44db-9e6d-46da12e46453	2026-05-17 16:07:34.105844	t	Vous avez été assigné pour la récupération du véhicule TG-1450-AW (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Nouvelle Mission	NOUVELLE_MISSION	16
+5	\N	2026-05-10 16:07:34.096308	\N	2026-05-10 16:13:47.938239	ffddda19-e90f-484b-8e58-80f9c4226c0d	2026-05-17 16:07:34.095289	t	Le chauffeur Moov Moov a été assigné à votre demande DEM-2026-00001.	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+8	\N	2026-05-10 16:29:17.790944	\N	2026-05-10 16:29:17.790944	c6467150-1661-4bf3-9faa-c1f8b2b1f8fc	2026-05-17 16:29:17.790944	f	Vous avez été assigné pour la récupération du véhicule INCONNU (DEM-2026-00002).	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Nouvelle Mission	NOUVELLE_MISSION	16
+9	\N	2026-05-10 16:39:16.457708	\N	2026-05-10 16:39:16.457708	48b085f9-80ab-43f9-8606-f6f7afe75b57	2026-05-17 16:39:16.453629	f	Vous avez été assigné pour la récupération du véhicule TG-1450-AW (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Nouvelle Mission	NOUVELLE_MISSION	17
+2	\N	2026-05-10 15:10:38.13665	\N	2026-05-10 16:42:18.707435	15ffc5d8-802c-4c29-910b-8a5493104465	2026-05-17 15:10:38.13665	t	Vous avez été assigné pour la récupération du véhicule  (DEM-2026-00003).	0386b053-3fda-4254-a4cc-85a92788aab1	Nouvelle Mission	NOUVELLE_MISSION	15
+11	\N	2026-05-10 18:06:24.589489	\N	2026-05-10 18:06:24.589489	d78b7c4d-1a20-497f-8e19-b262556c6a1c	2026-05-17 18:06:24.58736	f	Vous avez été assigné pour la récupération du véhicule TG-1450-AW (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Nouvelle Mission	NOUVELLE_MISSION	17
+13	\N	2026-05-10 22:02:50.506649	\N	2026-05-10 22:02:56.830133	55506540-b4dd-4c60-a5a0-5ce6ed18541d	2026-05-17 22:02:50.504855	t	Vous avez été assigné pour la récupération du véhicule  (DEM-2026-00003).	0386b053-3fda-4254-a4cc-85a92788aab1	Nouvelle Mission	NOUVELLE_MISSION	15
+14	\N	2026-05-10 22:02:50.522671	\N	2026-05-11 00:50:32.296368	b8bb03ea-0ecd-4ccb-91fb-4b830f1fb733	2026-05-17 22:02:50.522671	t	Le chauffeur kokou charles est désormais en charge de la récupération de votre véhicule (DEM-2026-00003).	0386b053-3fda-4254-a4cc-85a92788aab1	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+12	\N	2026-05-10 18:06:24.595127	\N	2026-05-12 13:48:46.240774	89747749-8765-4eda-9b1c-71b666aae40d	2026-05-17 18:06:24.59413	t	Le chauffeur paul paulo est désormais en charge de la récupération de votre véhicule (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+15	\N	2026-05-15 18:02:50.955337	\N	2026-05-15 18:02:50.955337	2f421c6b-fcce-4b3b-bbee-70d2ed44b974	2026-05-22 18:02:50.952289	f	Récupération véhicule INCONNU	dcda2805-c18e-4e0d-8052-6dd11e85bb83	Nouvelle Mission	NOUVELLE_MISSION	15
+3	\N	2026-05-10 15:58:52.517644	\N	2026-05-10 15:58:52.517644	6d608455-101d-4171-a623-4e46e8e95fcb	2026-05-17 15:58:52.51459	t	Le chauffeur Moov Moov a été assigné à votre demande DEM-2026-00002.	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+7	\N	2026-05-10 16:29:17.772563	\N	2026-05-10 16:29:17.772563	8f933263-e51f-4d6f-b14a-6c1b1c75c8e0	2026-05-17 16:29:17.768999	t	Le chauffeur Moov Moov a été assigné à votre demande DEM-2026-00002.	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+10	\N	2026-05-10 16:39:16.473789	\N	2026-05-10 16:39:16.473789	d775a37e-844b-4063-a8cb-e1d723652111	2026-05-17 16:39:16.472762	t	Le chauffeur paul paulo est désormais en charge de la récupération de votre véhicule (DEM-2026-00001).	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
+16	\N	2026-05-15 18:02:50.982316	\N	2026-05-15 18:02:50.982316	9768e69a-8b0e-41df-a17f-5d8f8aed88ad	2026-05-22 18:02:50.981652	t	Le chauffeur kokou charles arrive.	dcda2805-c18e-4e0d-8052-6dd11e85bb83	Chauffeur Assigné	CHAUFFEUR_ASSIGNE	8
 \.
 
 
@@ -1706,13 +1706,13 @@ COPY public.asset_visuel (id, create_by, create_date, update_by, update_date, uu
 65	\N	2026-05-05 10:13:46.598485	\N	2026-05-05 10:13:46.598485	e820c5eb-406e-4657-b13d-1cefa7f779f7	vehicules/images/54658d45-6f9f-41bd-ba8b-996555b03b9f.webp	INTERIEUR	\N	\N	12
 66	\N	2026-05-05 10:13:46.70844	\N	2026-05-05 10:13:46.70844	8c2c7159-3044-43a6-b771-ba9e8e2f576a	vehicules/images/35d360c7-f475-4ac8-aa0e-8677e991ccfc.webp	INTERIEUR	\N	\N	12
 67	\N	2026-05-05 10:13:46.711991	\N	2026-05-05 10:13:46.711991	38853bb5-553b-45b5-913e-117fd850d030	vehicules/images/10122cca-a503-4cdb-84da-c6800ad9785c.webp	INTERIEUR	\N	\N	12
-68	\N	2026-05-05 10:13:46.713522	\N	2026-05-05 10:13:46.713522	f1273e85-29c2-443b-8eff-b3fdc8fdd4e6	vehicules/images/394fe0fb-cf2b-4995-a565-5f6c2a807af1.png	INTERIEUR	\N	\N	12
+68	\N	2026-05-05 10:13:46.713522	\N	2026-05-05 10:13:46.713522	f1273e85-29c2-443b-8eff-b3fdc8fdd4e6	vehicules/images/394fe0fb-cf2b-4995-a565-5f6c2a807af1.webp	INTERIEUR	\N	\N	12
 69	\N	2026-05-05 10:13:46.71704	\N	2026-05-05 10:13:46.71704	02f45c33-28d8-424b-ab48-9538f707dfc0	vehicules/images/2c12bb2f-56e0-47bf-948b-f2b36b0851c0.png	INTERIEUR	\N	\N	12
 70	\N	2026-05-05 10:13:46.720563	\N	2026-05-05 10:13:46.720563	b23f6df1-2f3e-4002-8cad-a2474d2d69cf	vehicules/images/650d0779-b61c-4651-8ac2-532e58fdfbf6.png	INTERIEUR	\N	\N	12
-71	\N	2026-05-05 10:13:46.722511	\N	2026-05-05 10:13:46.722511	5ab31023-68e3-4b09-814e-f7a4e8fda251	vehicules/images/fb785973-210c-432f-a1ab-afeb68ac847d.png	INTERIEUR	\N	\N	12
+71	\N	2026-05-05 10:13:46.722511	\N	2026-05-05 10:13:46.722511	5ab31023-68e3-4b09-814e-f7a4e8fda251	vehicules/images/fb785973-210c-432f-a1ab-afeb68ac847d.webp	INTERIEUR	\N	\N	12
 72	\N	2026-05-05 10:13:46.727142	\N	2026-05-05 10:13:46.727142	03775f81-dd40-4f80-a0fe-8632f4ff4a6d	vehicules/images/e44ddcca-53b9-48cd-adc2-ba75125c0a04.png	INTERIEUR	\N	\N	12
 73	\N	2026-05-05 10:13:46.728647	\N	2026-05-05 10:13:46.728647	5790c008-8db5-4677-9d6e-684a73d5b72c	vehicules/images/159c8e78-6b22-418d-ae57-14ef7b4c8c11.webp	INTERIEUR	\N	\N	12
-12	\N	2026-04-28 09:36:02.921048	\N	2026-04-28 09:36:02.921048	67c22c75-cb0b-4ce5-ab53-6cfeadedb360	vehicules/images/dfb7ba65-44b0-474b-b745-da654eb34c4b.png	EXTERIEUR	\N	\N	9
+12	\N	2026-04-28 09:36:02.921048	\N	2026-04-28 09:36:02.921048	67c22c75-cb0b-4ce5-ab53-6cfeadedb360	vehicules/images/dfb7ba65-44b0-474b-b745-da654eb34c4b.webp	EXTERIEUR	\N	\N	9
 \.
 
 
@@ -1731,7 +1731,7 @@ COPY public.avis (id, create_by, create_date, update_by, update_date, uuid, comm
 COPY public.categorie_piece (id, create_by, create_date, update_by, update_date, uuid, libelle) FROM stdin;
 2	\N	2026-04-21 13:54:11.816626	\N	2026-04-21 13:54:11.816626	1f1183a3-f377-448e-9849-28def77b7e85	Moteurs
 3	\N	2026-04-21 13:54:11.82286	\N	2026-04-21 13:54:11.82286	d603456f-af4c-4a0e-bbfe-8db4d246512c	Accessoires
-4	\N	2026-04-21 13:54:11.829661	\N	2026-04-21 13:54:11.829661	b52a2ce8-141d-426d-a40b-d62276bdb455	Ã‰lectricitÃ©
+4	\N	2026-04-21 13:54:11.829661	\N	2026-04-21 13:54:11.829661	b52a2ce8-141d-426d-a40b-d62276bdb455	Électricité
 1	\N	2026-04-21 13:54:11.739603	\N	2026-04-21 13:56:11.538096	d5f7f7af-7de3-4927-ba2b-b0ed4eae86c3	Lubrifiants moteurs
 7	\N	2026-04-23 14:15:29.079771	\N	2026-04-23 14:15:29.079771	fcefb583-b51e-4141-a00e-41fa50417946	pallette de freins 
 8	\N	2026-04-23 14:37:44.315775	\N	2026-04-23 14:37:44.315775	e8adeef2-d102-4f0b-b427-19bc31986475	gentes
@@ -1744,7 +1744,7 @@ COPY public.categorie_piece (id, create_by, create_date, update_by, update_date,
 --
 
 COPY public.cms_contents (content_key, json_content) FROM stdin;
-about	{"title":"L'Excellence Automobile, de l'IntÃ©rieur Ã  l'ExtÃ©rieur","text":"Chez DIWA Internationale, nous sommes passionnÃ©s par l'idÃ©e de sublimer chaque vÃ©hicule...","parallaxImage":"/paralaxForAboutUs.webp","image1":"vehicules/images/607ff899-ca2e-494f-8bc2-fd4e3618c95a.png","image2":"vehicules/images/f7d11680-b804-4515-8004-e225419f3d75.png","stats":[{"label":"Heures de Travail","value":"1850+"},{"label":"Clients Satisfaits","value":"2138+"},{"label":"Experts QualifiÃ©s","value":"150+"},{"label":"AnnÃ©es d'ExpÃ©rience","value":"20+"}]}
+about	{"title":"L'Excellence Automobile, de l'Intérieur à l'Extérieur","text":"Chez DIWA Internationale, nous sommes passionnés par l'idée de sublimer chaque véhicule...","parallaxImage":"/paralaxForAboutUs.webp","image1":"vehicules/images/607ff899-ca2e-494f-8bc2-fd4e3618c95a.webp","image2":"vehicules/images/f7d11680-b804-4515-8004-e225419f3d75.webp","stats":[{"label":"Heures de Travail","value":"1850+"},{"label":"Clients Satisfaits","value":"2138+"},{"label":"Experts Qualifiés","value":"150+"},{"label":"Années d'Expérience","value":"20+"}]}
 \.
 
 
@@ -1802,7 +1802,7 @@ COPY public.configuration_vehicule (id, create_by, create_date, update_by, updat
 --
 
 COPY public.contact_messages (id, create_by, create_date, update_by, update_date, uuid, date_reponse, email, lu, message, nom, repondu, reponse, telephone) FROM stdin;
-1	\N	2026-05-06 12:01:05.389143	\N	2026-05-06 12:02:05.824208	5ef46beb-3266-428e-9227-ed125a5e6a52	2026-05-06 12:02:05.822158	pp302paroy@gmail.com	t	Erreur lors de l'envoi du message. Veuillez rÃ©essayer.	paul 	t	okay bonjour monsieur oui c'est possible 	+22892055775
+1	\N	2026-05-06 12:01:05.389143	\N	2026-05-06 12:02:05.824208	5ef46beb-3266-428e-9227-ed125a5e6a52	2026-05-06 12:02:05.822158	pp302paroy@gmail.com	t	Erreur lors de l'envoi du message. Veuillez réessayer.	paul 	t	okay bonjour monsieur oui c'est possible 	+22892055775
 2	\N	2026-05-15 19:03:38.288312	\N	2026-05-15 19:04:48.737169	abf89430-0cc4-4cb7-935e-e6659373aa49	2026-05-15 19:04:48.735617	tcheouafeipaulin@gmail.com	t	j'aimerais venir prendre rebdez vous 	Paul EL DEMON Tcheouafei	t	okay monsieur veez demai n	92055775
 \.
 
@@ -1828,10 +1828,10 @@ COPY public.creneau_horaire (id, create_by, create_date, update_by, update_date,
 --
 
 COPY public.demandes_intervention (id, create_by, create_date, update_by, update_date, uuid, adresse_visite, contact_visite, date_heure_reception, date_heure_sortie, demande_visite, description_probleme, frais_deplacement, photos_urls, reference, statut, urgence, vehicule_annee, vehicule_immatriculation, vehicule_kilometrage, vehicule_marque, vehicule_modele, vehicule_numero_chassis, client_id, receptionniste_id, date_heure_arrivee_garage, date_heure_recuperation, creneau_visite_id, technicien_id, adresse_livraison, demande_livraison, adresse_recuperation, contact_recuperation, frais_livraison, frais_recuperation, kilometrage_achat, observations_arrivee, photo_carte_grise_url, photo_plaque_url, photos_urls_client, vehicule_boite_vitesse, vehicule_carburant, vehicule_couleur, chauffeur_livraison_id, chauffeur_recuperation_id, chef_technicien_id, demande_recuperation, diagnostic_gratuit, vehicule_diwa, date_recuperation, note_disponibilite_client, creneau_souhaite_id) FROM stdin;
-1	\N	2026-04-30 17:58:32.464133	\N	2026-05-10 18:06:24.561173	0b8567b2-30d1-4260-ac7c-da0f28c13d63	LomÃ©, quartier administratif, face Ã  la plage	+22892055775	\N	\N	t	le vehicule ne s'allume plus 	15000.00		DEM-2026-00001	CHAUFFEUR_ASSIGNE	NORMALE	2025	TG-1450-AW	8000	MG	MG5	\N	8	\N	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	17	\N	f	f	f	\N	\N	\N
-2	\N	2026-05-10 08:09:04.226704	\N	2026-05-12 16:46:43.947946	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	\N	\N	\N	\N	f	CatÃ©gorie: MÃ©canique & Moteur\nDÃ©tails: DÃ©marrage difficile ou impossible, Perte de puissance moteur\nNotes: 	\N	\N	DEM-2026-00002	EN_ENREGISTREMENT	NORMALE	2026	BH548 T G	5000	MG	5	SADASDAASDA	8	\N	\N	\N	\N	\N	\N	f			\N	\N	\N		\N		\N	AUTOMATIQUE	ESSENCE		\N	\N	14	t	f	f	2026-05-15	Demande faite via le portail web	24
-3	\N	2026-05-10 15:09:56.110536	\N	2026-05-15 18:13:58.216697	0386b053-3fda-4254-a4cc-85a92788aab1	\N	\N	2026-05-15 18:13:25.720744	\N	f	CatÃ©gorie: Autre\nDescription: 	\N	\N	DEM-2026-00003	EN_DIAGNOSTIC	TRES_URGENTE	2026	FCGNFBNVNB	0	toyoa	h	VBNVBNV	8	9	\N	\N	\N	1		f	agor	90038340	\N	\N	\N		\N		\N	AUTOMATIQUE	ESSENCE		\N	15	14	t	f	f	2026-05-12	Demande faite via l'application mobile	23
-5	\N	2026-05-15 18:01:41.801503	\N	2026-05-15 18:24:55.952728	dcda2805-c18e-4e0d-8052-6dd11e85bb83	\N	\N	\N	\N	f	CatÃ©gorie: Ã‰lectronique & Bord\nDÃ©tails: Voyant allumÃ© sur le tableau de bord, ProblÃ¨me d'Ã©cran tactile ou GPS\nNotes: 	\N	\N	DEM-2026-00005	PROFORMA_VALIDE	TRES_URGENTE	\N	INCONNU	0	MG	5		8	\N	\N	\N	\N	1		f			\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	15	\N	t	f	f	2026-05-20	Demande faite via le portail web	22
+1	\N	2026-04-30 17:58:32.464133	\N	2026-05-10 18:06:24.561173	0b8567b2-30d1-4260-ac7c-da0f28c13d63	Lomé, quartier administratif, face à la plage	+22892055775	\N	\N	t	le vehicule ne s'allume plus 	15000.00		DEM-2026-00001	CHAUFFEUR_ASSIGNE	NORMALE	2025	TG-1450-AW	8000	MG	MG5	\N	8	\N	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	17	\N	f	f	f	\N	\N	\N
+2	\N	2026-05-10 08:09:04.226704	\N	2026-05-12 16:46:43.947946	8087196e-4cbc-4268-9ae6-e271d2f8e9f6	\N	\N	\N	\N	f	Catégorie: Mécanique & Moteur\nDétails: Démarrage difficile ou impossible, Perte de puissance moteur\nNotes: 	\N	\N	DEM-2026-00002	EN_ENREGISTREMENT	NORMALE	2026	BH548 T G	5000	MG	5	SADASDAASDA	8	\N	\N	\N	\N	\N	\N	f			\N	\N	\N		\N		\N	AUTOMATIQUE	ESSENCE		\N	\N	14	t	f	f	2026-05-15	Demande faite via le portail web	24
+3	\N	2026-05-10 15:09:56.110536	\N	2026-05-15 18:13:58.216697	0386b053-3fda-4254-a4cc-85a92788aab1	\N	\N	2026-05-15 18:13:25.720744	\N	f	Catégorie: Autre\nDescription: 	\N	\N	DEM-2026-00003	EN_DIAGNOSTIC	TRES_URGENTE	2026	FCGNFBNVNB	0	toyoa	h	VBNVBNV	8	9	\N	\N	\N	1		f	agor	90038340	\N	\N	\N		\N		\N	AUTOMATIQUE	ESSENCE		\N	15	14	t	f	f	2026-05-12	Demande faite via l'application mobile	23
+5	\N	2026-05-15 18:01:41.801503	\N	2026-05-15 18:24:55.952728	dcda2805-c18e-4e0d-8052-6dd11e85bb83	\N	\N	\N	\N	f	Catégorie: Électronique & Bord\nDétails: Voyant allumé sur le tableau de bord, Problème d'écran tactile ou GPS\nNotes: 	\N	\N	DEM-2026-00005	PROFORMA_VALIDE	TRES_URGENTE	\N	INCONNU	0	MG	5		8	\N	\N	\N	\N	1		f			\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	15	\N	t	f	f	2026-05-20	Demande faite via le portail web	22
 4	\N	2026-05-14 20:09:44.696519	\N	2026-06-15 18:05:52.232281	32536645-5737-4929-8df9-593452e4a831	\N	\N	2026-05-14 20:13:03.203828	\N	f	Autre: batterie faible 	\N	\N	DEM-2026-00004	SELECTION_RECUE	NORMALE	2026	TG 2025 DF	3000	toyota 	rav4	DFGDFGDFGDFGD	8	9	\N	\N	\N	1	lome agoe 2 	t	\N	\N	\N	\N	\N		\N		\N	AUTOMATIQUE	ESSENCE		16	\N	14	f	f	f	\N	\N	\N
 \.
 
@@ -1859,9 +1859,9 @@ COPY public.favoris (id, create_by, create_date, update_by, update_date, uuid, u
 --
 
 COPY public.finition (id, create_by, create_date, update_by, update_date, uuid, nom, prix_supplement, vehicule_id, image) FROM stdin;
-1	\N	2026-05-04 17:08:10.740686	\N	2026-05-04 17:08:10.740686	6c9b5d05-d50b-4cd4-baae-16c5dd79d45c	LS-U	0	12	vehicules/images/f516d799-8f08-43ec-a1a4-2f2e729d7678.png
-2	\N	2026-05-04 17:08:51.300798	\N	2026-05-04 17:08:51.300798	0bebc1aa-6368-4023-b873-46d94858771b	LS-T	0	12	vehicules/images/5775a587-eb53-43e2-9671-f6989e9d1a37.png
-3	\N	2026-05-04 17:09:14.1113	\N	2026-05-04 17:09:14.1113	caa5bb9c-a31e-43fd-b401-95c7cc71c0c5	X-TERRAIN	0	12	vehicules/images/41a82fa0-5b2d-4069-8ae1-f3b52f7f11ad.png
+1	\N	2026-05-04 17:08:10.740686	\N	2026-05-04 17:08:10.740686	6c9b5d05-d50b-4cd4-baae-16c5dd79d45c	LS-U	0	12	vehicules/images/f516d799-8f08-43ec-a1a4-2f2e729d7678.webp
+2	\N	2026-05-04 17:08:51.300798	\N	2026-05-04 17:08:51.300798	0bebc1aa-6368-4023-b873-46d94858771b	LS-T	0	12	vehicules/images/5775a587-eb53-43e2-9671-f6989e9d1a37.webp
+3	\N	2026-05-04 17:09:14.1113	\N	2026-05-04 17:09:14.1113	caa5bb9c-a31e-43fd-b401-95c7cc71c0c5	X-TERRAIN	0	12	vehicules/images/41a82fa0-5b2d-4069-8ae1-f3b52f7f11ad.webp
 \.
 
 
@@ -1870,12 +1870,12 @@ COPY public.finition (id, create_by, create_date, update_by, update_date, uuid, 
 --
 
 COPY public.gamme_prix (id, create_by, create_date, update_by, update_date, uuid, categorie, description, designation, prix_max, prix_min) FROM stdin;
-1	\N	2026-04-30 10:20:46.559015	\N	2026-04-30 10:20:46.559015	8e2da675-f86d-4412-a563-eae89f3d4e16	Freinage	Remplacement plaquettes avant/arriÃ¨re	Plaquettes de frein	45000.00	15000.00
+1	\N	2026-04-30 10:20:46.559015	\N	2026-04-30 10:20:46.559015	8e2da675-f86d-4412-a563-eae89f3d4e16	Freinage	Remplacement plaquettes avant/arrière	Plaquettes de frein	45000.00	15000.00
 2	\N	2026-04-30 10:20:46.568774	\N	2026-04-30 10:20:46.568774	c8d006d5-e2d3-4a5f-aca5-24ee3de155b2	Freinage	Paire de disques de frein	Disques de frein	120000.00	40000.00
 3	\N	2026-04-30 10:20:46.571303	\N	2026-04-30 10:20:46.571303	a7affdd5-2718-4cd2-b114-c38cdc2ee5c3	Suspension	Paire d'amortisseurs	Amortisseurs	250000.00	60000.00
-4	\N	2026-04-30 10:20:46.574862	\N	2026-04-30 10:20:46.574862	58ac188f-20b4-4633-b3f1-a24f5369770d	ElectricitÃ©	Batterie sans entretien	Batterie 12V	95000.00	45000.00
+4	\N	2026-04-30 10:20:46.574862	\N	2026-04-30 10:20:46.574862	58ac188f-20b4-4633-b3f1-a24f5369770d	Electricité	Batterie sans entretien	Batterie 12V	95000.00	45000.00
 5	\N	2026-04-30 10:20:46.578391	\N	2026-04-30 10:20:46.578391	a604ed6e-d254-4820-82ce-ca73a1a0b5ae	Moteur	Courroie + galets	Kit Distribution	350000.00	80000.00
-6	\N	2026-04-30 10:20:46.582464	\N	2026-04-30 10:20:46.582464	2ad6aab7-da3b-41dd-afd9-9da139bfd5d4	Entretien	Huile + Filtres	Vidange ComplÃ¨te	75000.00	25000.00
+6	\N	2026-04-30 10:20:46.582464	\N	2026-04-30 10:20:46.582464	2ad6aab7-da3b-41dd-afd9-9da139bfd5d4	Entretien	Huile + Filtres	Vidange Complète	75000.00	25000.00
 \.
 
 
@@ -1885,74 +1885,74 @@ COPY public.gamme_prix (id, create_by, create_date, update_by, update_date, uuid
 
 COPY public.historique_statuts_demande (id, create_by, create_date, update_by, update_date, uuid, ancien_statut, commentaire, nouveau_statut, auteur_id, demande_id) FROM stdin;
 1	\N	2026-04-30 17:58:32.540397	\N	2026-04-30 17:58:32.540397	38202e1e-dde6-4807-84f8-9bcc4de1507c	\N	Demande soumise par le client	SOUMISE	8	1
-4	\N	2026-05-07 17:58:30.107262	\N	2026-05-07 17:58:30.107262	b8d1bf5d-2050-4a4e-848c-c43009874006	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : kokou charles	CHAUFFEUR_ASSIGNE	9	1
+4	\N	2026-05-07 17:58:30.107262	\N	2026-05-07 17:58:30.107262	b8d1bf5d-2050-4a4e-848c-c43009874006	SOUMISE	Chauffeur assigné pour récupération : kokou charles	CHAUFFEUR_ASSIGNE	9	1
 5	\N	2026-05-10 08:09:04.38695	\N	2026-05-10 08:09:04.38695	b703c89a-8afd-4bd7-a4f8-2be25fcce232	\N	Demande soumise par le client	SOUMISE	8	2
-6	\N	2026-05-10 08:47:36.506439	\N	2026-05-10 08:47:36.506439	5d83366c-8688-4776-9ae8-e136128c2201	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	1
-7	\N	2026-05-10 09:09:16.923861	\N	2026-05-10 09:09:16.923861	d247d060-d41a-4f62-8f4d-fcce4cf6be7d	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : kokou charles	CHAUFFEUR_ASSIGNE	9	2
+6	\N	2026-05-10 08:47:36.506439	\N	2026-05-10 08:47:36.506439	5d83366c-8688-4776-9ae8-e136128c2201	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	1
+7	\N	2026-05-10 09:09:16.923861	\N	2026-05-10 09:09:16.923861	d247d060-d41a-4f62-8f4d-fcce4cf6be7d	SOUMISE	Chauffeur assigné pour récupération : kokou charles	CHAUFFEUR_ASSIGNE	9	2
 8	\N	2026-05-10 15:09:56.179372	\N	2026-05-10 15:09:56.179372	6a412122-bbfa-4031-bd65-5b46a7f567dc	\N	Demande soumise par le client	SOUMISE	8	3
-9	\N	2026-05-10 15:10:38.123816	\N	2026-05-10 15:10:38.123816	91b33164-6130-4911-96f6-424f7e46a3c5	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : kokou charles	CHAUFFEUR_ASSIGNE	9	3
-10	\N	2026-05-10 15:57:12.524945	\N	2026-05-10 15:57:12.524945	338cf862-9d45-4b35-b630-cb1be92943e3	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	2
-11	\N	2026-05-10 15:58:52.512212	\N	2026-05-10 15:58:52.512212	7b4505d1-4c4a-4916-9dbf-59bd8a39585b	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : Moov Moov	CHAUFFEUR_ASSIGNE	9	2
-12	\N	2026-05-10 16:07:34.081988	\N	2026-05-10 16:07:34.081988	9860be92-28e2-4315-ae4e-812038ec8966	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : Moov Moov	CHAUFFEUR_ASSIGNE	9	1
-13	\N	2026-05-10 16:28:59.311033	\N	2026-05-10 16:28:59.311033	be21dce2-100e-401c-96a1-365096c27042	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	2
-14	\N	2026-05-10 16:29:05.319772	\N	2026-05-10 16:29:05.319772	7016ad8f-0786-4210-8b37-361fdc5e48f1	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	1
-15	\N	2026-05-10 16:29:17.76395	\N	2026-05-10 16:29:17.76395	f571d815-e056-4e92-b853-870efaf73032	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : Moov Moov	CHAUFFEUR_ASSIGNE	9	2
-16	\N	2026-05-10 16:39:16.300547	\N	2026-05-10 16:39:16.300547	d0c23dbe-8c13-41d7-987e-5a913458f9a8	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : paul paulo	CHAUFFEUR_ASSIGNE	9	1
-17	\N	2026-05-10 18:06:02.485744	\N	2026-05-10 18:06:02.485744	8384b443-9560-4263-828a-b2b54de9cc68	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	1
-18	\N	2026-05-10 18:06:24.546897	\N	2026-05-10 18:06:24.546897	ef081698-1ee2-488f-8039-9712a1a07556	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : paul paulo	CHAUFFEUR_ASSIGNE	9	1
-19	\N	2026-05-10 18:09:00.754961	\N	2026-05-10 18:09:00.754961	bcb8ec2c-8cf5-4e65-b021-8d4e82ae1ace	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	3
-20	\N	2026-05-10 18:09:05.020275	\N	2026-05-10 18:09:05.020275	eb2e15f4-dbdd-48c7-a7ef-2198f21b8651	CHAUFFEUR_ASSIGNE	Mission annulÃ©e manuellement â€” Chauffeur libÃ©rÃ©	SOUMISE	9	2
-21	\N	2026-05-10 22:02:50.238584	\N	2026-05-10 22:02:50.238584	3f85645a-d854-4ba1-bb71-c863d0b28172	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : kokou charles	CHAUFFEUR_ASSIGNE	9	3
+9	\N	2026-05-10 15:10:38.123816	\N	2026-05-10 15:10:38.123816	91b33164-6130-4911-96f6-424f7e46a3c5	SOUMISE	Chauffeur assigné pour récupération : kokou charles	CHAUFFEUR_ASSIGNE	9	3
+10	\N	2026-05-10 15:57:12.524945	\N	2026-05-10 15:57:12.524945	338cf862-9d45-4b35-b630-cb1be92943e3	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	2
+11	\N	2026-05-10 15:58:52.512212	\N	2026-05-10 15:58:52.512212	7b4505d1-4c4a-4916-9dbf-59bd8a39585b	SOUMISE	Chauffeur assigné pour récupération : Moov Moov	CHAUFFEUR_ASSIGNE	9	2
+12	\N	2026-05-10 16:07:34.081988	\N	2026-05-10 16:07:34.081988	9860be92-28e2-4315-ae4e-812038ec8966	SOUMISE	Chauffeur assigné pour récupération : Moov Moov	CHAUFFEUR_ASSIGNE	9	1
+13	\N	2026-05-10 16:28:59.311033	\N	2026-05-10 16:28:59.311033	be21dce2-100e-401c-96a1-365096c27042	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	2
+14	\N	2026-05-10 16:29:05.319772	\N	2026-05-10 16:29:05.319772	7016ad8f-0786-4210-8b37-361fdc5e48f1	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	1
+15	\N	2026-05-10 16:29:17.76395	\N	2026-05-10 16:29:17.76395	f571d815-e056-4e92-b853-870efaf73032	SOUMISE	Chauffeur assigné pour récupération : Moov Moov	CHAUFFEUR_ASSIGNE	9	2
+16	\N	2026-05-10 16:39:16.300547	\N	2026-05-10 16:39:16.300547	d0c23dbe-8c13-41d7-987e-5a913458f9a8	SOUMISE	Chauffeur assigné pour récupération : paul paulo	CHAUFFEUR_ASSIGNE	9	1
+17	\N	2026-05-10 18:06:02.485744	\N	2026-05-10 18:06:02.485744	8384b443-9560-4263-828a-b2b54de9cc68	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	1
+18	\N	2026-05-10 18:06:24.546897	\N	2026-05-10 18:06:24.546897	ef081698-1ee2-488f-8039-9712a1a07556	SOUMISE	Chauffeur assigné pour récupération : paul paulo	CHAUFFEUR_ASSIGNE	9	1
+19	\N	2026-05-10 18:09:00.754961	\N	2026-05-10 18:09:00.754961	bcb8ec2c-8cf5-4e65-b021-8d4e82ae1ace	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	3
+20	\N	2026-05-10 18:09:05.020275	\N	2026-05-10 18:09:05.020275	eb2e15f4-dbdd-48c7-a7ef-2198f21b8651	CHAUFFEUR_ASSIGNE	Mission annulée manuellement — Chauffeur libéré	SOUMISE	9	2
+21	\N	2026-05-10 22:02:50.238584	\N	2026-05-10 22:02:50.238584	3f85645a-d854-4ba1-bb71-c863d0b28172	SOUMISE	Chauffeur assigné pour récupération : kokou charles	CHAUFFEUR_ASSIGNE	9	3
 22	\N	2026-05-10 22:03:03.370918	\N	2026-05-10 22:03:03.370918	2fecd968-5a5d-4dd8-898a-b1b09ea45c2f	CHAUFFEUR_ASSIGNE	Chauffeur en route vers le client	CHAUFFEUR_EN_ROUTE	15	3
-23	\N	2026-05-10 22:05:10.463221	\N	2026-05-10 22:05:10.463221	7e05557c-6031-4cd1-8183-67ba4d65de39	CHAUFFEUR_EN_ROUTE	Chauffeur arrivÃ© chez le client	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	15	3
-24	\N	2026-05-11 00:50:05.742076	\N	2026-05-11 00:50:05.742076	6d09fe64-a6c5-4832-8393-260af0b6a421	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	EnlÃ¨vement validÃ© par le client	VEHICULE_EN_TRANSIT	15	3
-25	\N	2026-05-11 01:12:35.914651	\N	2026-05-11 01:12:35.914651	0b5a02c9-f575-47ee-a76a-ec2376937439	VEHICULE_EN_TRANSIT	VÃ©hicule rÃ©ceptionnÃ© au garage par le chauffeur	EN_RECEPTION	15	3
-26	\N	2026-05-11 14:47:33.880067	\N	2026-05-11 14:47:33.880067	46f69e78-6ec5-4492-8db1-7c75d2bc75d6	SOUMISE	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-27	\N	2026-05-11 14:48:05.811102	\N	2026-05-11 14:48:05.811102	46aae61c-cede-4920-a74b-bf469833d9f2	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-28	\N	2026-05-11 15:13:24.87893	\N	2026-05-11 15:13:24.87893	4358f01c-8892-4e37-b5f4-1b9b93ee05df	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-29	\N	2026-05-11 15:13:52.20215	\N	2026-05-11 15:13:52.20215	af934716-8d4f-4f77-aaaa-7f51efcc3891	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-30	\N	2026-05-11 15:46:48.60506	\N	2026-05-11 15:46:48.60506	ec1ad2ae-14c1-4d71-b1df-308f79bc0941	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-31	\N	2026-05-11 16:00:03.308548	\N	2026-05-11 16:00:03.308548	62a7a484-83ba-4419-9cd2-02207838eaa7	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-32	\N	2026-05-12 15:36:39.567877	\N	2026-05-12 15:36:39.567877	71a77244-c91e-4c42-b6f8-23339d06cea4	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-33	\N	2026-05-12 16:37:13.658348	\N	2026-05-12 16:37:13.658348	7f50cc6c-2591-422c-8572-d3149a555d75	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-34	\N	2026-05-12 16:38:01.118212	\N	2026-05-12 16:38:01.118212	b1ae6d42-b0f4-4fe7-b6b7-8a52905fd812	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-35	\N	2026-05-12 16:44:57.02445	\N	2026-05-12 16:44:57.02445	1510b493-1ce4-4864-b951-d337acc94f07	EN_RECEPTION	Technicien assignÃ© pour diagnostic : null null	EN_DIAGNOSTIC	14	3
-36	\N	2026-05-12 16:46:43.953129	\N	2026-05-12 16:46:43.953129	78a81852-f0cc-452b-a2f8-c9965df065f0	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-37	\N	2026-05-14 14:52:52.450283	\N	2026-05-14 14:52:52.450283	2b626e62-dcf4-4a12-8cf2-2af9b2704b61	EN_DIAGNOSTIC	GÃ©nÃ©ration du Pro Forma Technique (V1)	PROFORMA_V1	14	3
-38	\N	2026-05-14 16:26:28.055772	\N	2026-05-14 16:26:28.055772	46cdf27f-96ad-4ab4-b83a-0ed9e448f9be	PROFORMA_V1	Mise Ã  jour des prix par la rÃ©ception	PROFORMA_V1	9	3
-39	\N	2026-05-14 16:26:28.251276	\N	2026-05-14 16:26:28.251276	dd49396d-b358-4d39-b7e4-e1626213b5a1	PROFORMA_V1	Pro Forma envoyÃ© pour validation client	EN_ATTENTE_CLIENT	9	3
-40	\N	2026-05-14 16:35:53.234687	\N	2026-05-14 16:35:53.234687	ee614b34-f46d-476b-ade6-c7a90cdfc963	EN_ATTENTE_CLIENT	Pro Forma validÃ© par le client. DÃ©but des travaux.	EN_COURS_REPARATION	8	3
-41	\N	2026-05-14 16:36:56.056136	\N	2026-05-14 16:36:56.056136	3d1225b4-afc6-478a-8093-a83b7b1f1aa7	EN_COURS_REPARATION	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	3
-42	\N	2026-05-14 16:37:21.868973	\N	2026-05-14 16:37:21.868973	e8fd7869-e92f-41ef-84fc-a75ee7aa668f	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	3
-43	\N	2026-05-14 16:59:34.561783	\N	2026-05-14 16:59:34.561783	4b31c635-37d9-4f21-856d-13d30e0b1d37	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	2
-44	\N	2026-05-14 20:09:44.752568	\N	2026-05-14 20:09:44.752568	296d6518-e089-4bd7-9599-186d3ece52c0	\N	ArrivÃ©e physique du vÃ©hicule au garage (Client: paul TCHEOUAFEI )	VEHICULE_RECU	9	4
-45	\N	2026-05-14 20:10:43.339481	\N	2026-05-14 20:10:43.339481	bd2d2401-a519-4866-a076-ed30e47efdaa	VEHICULE_RECU	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	4
-46	\N	2026-05-14 20:12:30.263696	\N	2026-05-14 20:12:30.263696	6a1ba053-9b53-4add-ad99-16c01ced0173	EN_ENREGISTREMENT	Fiche technique complÃ©tÃ©e â€” Attente validation rÃ©ception	EN_ENREGISTREMENT	14	4
-47	\N	2026-05-14 20:13:03.20873	\N	2026-05-14 20:13:03.20873	f3dc36e2-4971-49d1-89dc-60c73f185783	EN_ENREGISTREMENT	RÃ©ception validÃ©e - VÃ©hicule officiellement enregistrÃ©	EN_RECEPTION	9	4
-48	\N	2026-05-14 20:13:19.952431	\N	2026-05-14 20:13:19.952431	f1ff7e80-7e7b-4ca3-aeda-baa3b639260f	EN_RECEPTION	Technicien assignÃ© pour diagnostic : null null	EN_DIAGNOSTIC	14	4
-49	\N	2026-05-14 20:13:44.042802	\N	2026-05-14 20:13:44.042802	46eb26ce-940c-47cc-a7a5-5bbe8555dfc5	EN_DIAGNOSTIC	GÃ©nÃ©ration du Pro Forma Technique (V1)	PROFORMA_V1	14	4
-50	\N	2026-05-14 23:00:33.671409	\N	2026-05-14 23:00:33.671409	cc4f09a3-c55b-4afd-86c5-1bcc93040264	PROFORMA_V1	GÃ©nÃ©ration du Pro Forma Technique (V1)	PROFORMA_V1	14	4
-51	\N	2026-05-14 23:04:09.94425	\N	2026-05-14 23:04:09.94425	18223e06-b2dc-440c-8c90-2fad1e77ba19	EN_ATTENTE_CLIENT	Prix ajoutÃ©s - En attente validation client	EN_ATTENTE_CLIENT	9	4
-52	\N	2026-05-14 23:04:10.045519	\N	2026-05-14 23:04:10.045519	8e8e1513-fcd9-451e-bf16-31817b41a4b6	EN_ATTENTE_CLIENT	Pro Forma envoyÃ© pour validation client	EN_ATTENTE_CLIENT	9	4
-53	\N	2026-05-14 23:05:01.576213	\N	2026-05-14 23:05:01.576213	d6f72d7f-3f96-4abc-89d3-02dfe28179bd	SELECTION_RECUE	Pro Forma validÃ© par le client. En attente de validation finale DIWA.	SELECTION_RECUE	8	4
-54	\N	2026-05-14 23:29:32.992778	\N	2026-05-14 23:29:32.992778	f6cf3ece-c899-4442-84a6-0f508d403cc7	EN_ATTENTE_CLIENT	Travaux affectÃ©s Ã  Ata Koffi. Fin prÃ©vue : 2026-05-13T18:00	EN_COURS_REPARATION	14	4
-55	\N	2026-05-14 23:58:03.57319	\N	2026-05-14 23:58:03.57319	5902b118-8c3e-4eed-a1a9-af7cae2385d1	EN_COURS_REPARATION	Travaux terminÃ©s - VÃ©hicule prÃªt	PRET	14	4
-56	\N	2026-05-14 23:58:09.255319	\N	2026-05-14 23:58:09.255319	87241ce7-1853-41bd-be88-58563cca1596	PRET	Travaux terminÃ©s - VÃ©hicule prÃªt	PRET	14	4
+23	\N	2026-05-10 22:05:10.463221	\N	2026-05-10 22:05:10.463221	7e05557c-6031-4cd1-8183-67ba4d65de39	CHAUFFEUR_EN_ROUTE	Chauffeur arrivé chez le client	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	15	3
+24	\N	2026-05-11 00:50:05.742076	\N	2026-05-11 00:50:05.742076	6d09fe64-a6c5-4832-8393-260af0b6a421	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	Enlèvement validé par le client	VEHICULE_EN_TRANSIT	15	3
+25	\N	2026-05-11 01:12:35.914651	\N	2026-05-11 01:12:35.914651	0b5a02c9-f575-47ee-a76a-ec2376937439	VEHICULE_EN_TRANSIT	Véhicule réceptionné au garage par le chauffeur	EN_RECEPTION	15	3
+26	\N	2026-05-11 14:47:33.880067	\N	2026-05-11 14:47:33.880067	46f69e78-6ec5-4492-8db1-7c75d2bc75d6	SOUMISE	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+27	\N	2026-05-11 14:48:05.811102	\N	2026-05-11 14:48:05.811102	46aae61c-cede-4920-a74b-bf469833d9f2	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+28	\N	2026-05-11 15:13:24.87893	\N	2026-05-11 15:13:24.87893	4358f01c-8892-4e37-b5f4-1b9b93ee05df	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+29	\N	2026-05-11 15:13:52.20215	\N	2026-05-11 15:13:52.20215	af934716-8d4f-4f77-aaaa-7f51efcc3891	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+30	\N	2026-05-11 15:46:48.60506	\N	2026-05-11 15:46:48.60506	ec1ad2ae-14c1-4d71-b1df-308f79bc0941	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+31	\N	2026-05-11 16:00:03.308548	\N	2026-05-11 16:00:03.308548	62a7a484-83ba-4419-9cd2-02207838eaa7	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+32	\N	2026-05-12 15:36:39.567877	\N	2026-05-12 15:36:39.567877	71a77244-c91e-4c42-b6f8-23339d06cea4	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+33	\N	2026-05-12 16:37:13.658348	\N	2026-05-12 16:37:13.658348	7f50cc6c-2591-422c-8572-d3149a555d75	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+34	\N	2026-05-12 16:38:01.118212	\N	2026-05-12 16:38:01.118212	b1ae6d42-b0f4-4fe7-b6b7-8a52905fd812	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+35	\N	2026-05-12 16:44:57.02445	\N	2026-05-12 16:44:57.02445	1510b493-1ce4-4864-b951-d337acc94f07	EN_RECEPTION	Technicien assigné pour diagnostic : null null	EN_DIAGNOSTIC	14	3
+36	\N	2026-05-12 16:46:43.953129	\N	2026-05-12 16:46:43.953129	78a81852-f0cc-452b-a2f8-c9965df065f0	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+37	\N	2026-05-14 14:52:52.450283	\N	2026-05-14 14:52:52.450283	2b626e62-dcf4-4a12-8cf2-2af9b2704b61	EN_DIAGNOSTIC	Génération du Pro Forma Technique (V1)	PROFORMA_V1	14	3
+38	\N	2026-05-14 16:26:28.055772	\N	2026-05-14 16:26:28.055772	46cdf27f-96ad-4ab4-b83a-0ed9e448f9be	PROFORMA_V1	Mise à jour des prix par la réception	PROFORMA_V1	9	3
+39	\N	2026-05-14 16:26:28.251276	\N	2026-05-14 16:26:28.251276	dd49396d-b358-4d39-b7e4-e1626213b5a1	PROFORMA_V1	Pro Forma envoyé pour validation client	EN_ATTENTE_CLIENT	9	3
+40	\N	2026-05-14 16:35:53.234687	\N	2026-05-14 16:35:53.234687	ee614b34-f46d-476b-ade6-c7a90cdfc963	EN_ATTENTE_CLIENT	Pro Forma validé par le client. Début des travaux.	EN_COURS_REPARATION	8	3
+41	\N	2026-05-14 16:36:56.056136	\N	2026-05-14 16:36:56.056136	3d1225b4-afc6-478a-8093-a83b7b1f1aa7	EN_COURS_REPARATION	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	3
+42	\N	2026-05-14 16:37:21.868973	\N	2026-05-14 16:37:21.868973	e8fd7869-e92f-41ef-84fc-a75ee7aa668f	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	3
+43	\N	2026-05-14 16:59:34.561783	\N	2026-05-14 16:59:34.561783	4b31c635-37d9-4f21-856d-13d30e0b1d37	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	2
+44	\N	2026-05-14 20:09:44.752568	\N	2026-05-14 20:09:44.752568	296d6518-e089-4bd7-9599-186d3ece52c0	\N	Arrivée physique du véhicule au garage (Client: paul TCHEOUAFEI )	VEHICULE_RECU	9	4
+45	\N	2026-05-14 20:10:43.339481	\N	2026-05-14 20:10:43.339481	bd2d2401-a519-4866-a076-ed30e47efdaa	VEHICULE_RECU	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	4
+46	\N	2026-05-14 20:12:30.263696	\N	2026-05-14 20:12:30.263696	6a1ba053-9b53-4add-ad99-16c01ced0173	EN_ENREGISTREMENT	Fiche technique complétée — Attente validation réception	EN_ENREGISTREMENT	14	4
+47	\N	2026-05-14 20:13:03.20873	\N	2026-05-14 20:13:03.20873	f3dc36e2-4971-49d1-89dc-60c73f185783	EN_ENREGISTREMENT	Réception validée - Véhicule officiellement enregistré	EN_RECEPTION	9	4
+48	\N	2026-05-14 20:13:19.952431	\N	2026-05-14 20:13:19.952431	f1ff7e80-7e7b-4ca3-aeda-baa3b639260f	EN_RECEPTION	Technicien assigné pour diagnostic : null null	EN_DIAGNOSTIC	14	4
+49	\N	2026-05-14 20:13:44.042802	\N	2026-05-14 20:13:44.042802	46eb26ce-940c-47cc-a7a5-5bbe8555dfc5	EN_DIAGNOSTIC	Génération du Pro Forma Technique (V1)	PROFORMA_V1	14	4
+50	\N	2026-05-14 23:00:33.671409	\N	2026-05-14 23:00:33.671409	cc4f09a3-c55b-4afd-86c5-1bcc93040264	PROFORMA_V1	Génération du Pro Forma Technique (V1)	PROFORMA_V1	14	4
+51	\N	2026-05-14 23:04:09.94425	\N	2026-05-14 23:04:09.94425	18223e06-b2dc-440c-8c90-2fad1e77ba19	EN_ATTENTE_CLIENT	Prix ajoutés - En attente validation client	EN_ATTENTE_CLIENT	9	4
+52	\N	2026-05-14 23:04:10.045519	\N	2026-05-14 23:04:10.045519	8e8e1513-fcd9-451e-bf16-31817b41a4b6	EN_ATTENTE_CLIENT	Pro Forma envoyé pour validation client	EN_ATTENTE_CLIENT	9	4
+53	\N	2026-05-14 23:05:01.576213	\N	2026-05-14 23:05:01.576213	d6f72d7f-3f96-4abc-89d3-02dfe28179bd	SELECTION_RECUE	Pro Forma validé par le client. En attente de validation finale DIWA.	SELECTION_RECUE	8	4
+54	\N	2026-05-14 23:29:32.992778	\N	2026-05-14 23:29:32.992778	f6cf3ece-c899-4442-84a6-0f508d403cc7	EN_ATTENTE_CLIENT	Travaux affectés à Ata Koffi. Fin prévue : 2026-05-13T18:00	EN_COURS_REPARATION	14	4
+55	\N	2026-05-14 23:58:03.57319	\N	2026-05-14 23:58:03.57319	5902b118-8c3e-4eed-a1a9-af7cae2385d1	EN_COURS_REPARATION	Travaux terminés - Véhicule prêt	PRET	14	4
+56	\N	2026-05-14 23:58:09.255319	\N	2026-05-14 23:58:09.255319	87241ce7-1853-41bd-be88-58563cca1596	PRET	Travaux terminés - Véhicule prêt	PRET	14	4
 57	\N	2026-05-15 18:01:42.46964	\N	2026-05-15 18:01:42.46964	cf54f8b2-0e99-4a04-9631-b276b9a87a5f	\N	Demande soumise par le client	SOUMISE	8	5
-58	\N	2026-05-15 18:02:50.896859	\N	2026-05-15 18:02:50.896859	6df3970a-d768-4028-9cc1-bbd51b6495a3	SOUMISE	Chauffeur assignÃ© pour rÃ©cupÃ©ration : kokou charles	CHAUFFEUR_ASSIGNE	9	5
+58	\N	2026-05-15 18:02:50.896859	\N	2026-05-15 18:02:50.896859	6df3970a-d768-4028-9cc1-bbd51b6495a3	SOUMISE	Chauffeur assigné pour récupération : kokou charles	CHAUFFEUR_ASSIGNE	9	5
 59	\N	2026-05-15 18:03:31.244877	\N	2026-05-15 18:03:31.244877	af61d1d1-b9f0-45e5-ab43-0748ddf2a400	CHAUFFEUR_ASSIGNE	Chauffeur en route vers le client	CHAUFFEUR_EN_ROUTE	15	5
-60	\N	2026-05-15 18:03:50.775745	\N	2026-05-15 18:03:50.775745	ac0dd986-3fa4-4f1b-beea-808305b0c6f7	CHAUFFEUR_EN_ROUTE	Chauffeur arrivÃ© chez le client	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	15	5
-61	\N	2026-05-15 18:08:56.729495	\N	2026-05-15 18:08:56.729495	25ece943-9c9b-4778-9cda-b31aa42ce0a4	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	EnlÃ¨vement validÃ© par le client	VEHICULE_EN_TRANSIT	15	5
-62	\N	2026-05-15 18:09:11.609184	\N	2026-05-15 18:09:11.609184	7a59ceba-942b-4e92-bcff-f1a08ac4aac6	VEHICULE_EN_TRANSIT	Chauffeur a quittÃ© le client, en route vers DIWA	VEHICULE_EN_TRANSIT	15	5
-63	\N	2026-05-15 18:09:15.689759	\N	2026-05-15 18:09:15.689759	e54d143d-2325-4a68-b83c-e9e66033af18	VEHICULE_EN_TRANSIT	VÃ©hicule arrivÃ© au centre DIWA	VEHICULE_RECU	15	5
-64	\N	2026-05-15 18:11:09.601278	\N	2026-05-15 18:11:09.601278	0e3bd70d-4e7c-4dd2-bfc5-41ec6bba533d	VEHICULE_RECU	VÃ©hicule rÃ©ceptionnÃ© au garage par le chauffeur	EN_RECEPTION	15	5
-65	\N	2026-05-15 18:12:19.405047	\N	2026-05-15 18:12:19.405047	da511d8a-6e94-4be4-b203-cd8b916076a9	EN_RECEPTION	Technicien assignÃ© pour diagnostic : null null	EN_DIAGNOSTIC	9	5
-66	\N	2026-05-15 18:13:25.731424	\N	2026-05-15 18:13:25.731424	9d5682cf-cab6-4dc3-bd2b-d133dd02bf8a	EN_ENREGISTREMENT	RÃ©ception validÃ©e - VÃ©hicule officiellement enregistrÃ©	EN_RECEPTION	9	3
-67	\N	2026-05-15 18:13:58.198344	\N	2026-05-15 18:13:58.198344	f94963e2-d64a-4620-8215-2e39444d3fc9	EN_RECEPTION	Technicien assignÃ© pour diagnostic : null null	EN_DIAGNOSTIC	14	3
-68	\N	2026-05-15 18:17:26.848356	\N	2026-05-15 18:17:26.848356	0a3a162d-cd00-4cc3-bacc-533b3acb81a4	EN_DIAGNOSTIC	GÃ©nÃ©ration du Pro Forma Technique (V1)	PROFORMA_V1	14	5
-69	\N	2026-05-15 18:18:31.828832	\N	2026-05-15 18:18:31.828832	0621cd0b-dbdc-478f-beb9-5709550b216d	EN_ATTENTE_CLIENT	Prix ajoutÃ©s - En attente validation client	EN_ATTENTE_CLIENT	9	5
-70	\N	2026-05-15 18:18:31.965733	\N	2026-05-15 18:18:31.965733	562a8981-698c-4e0b-8dce-a0a831f4c5e1	EN_ATTENTE_CLIENT	Pro Forma envoyÃ© pour validation client	EN_ATTENTE_CLIENT	9	5
-71	\N	2026-05-15 18:22:27.536879	\N	2026-05-15 18:22:27.536879	27ef8ee2-c8d6-4077-a333-b77dc60b415e	SELECTION_RECUE	Pro Forma validÃ© par le client. En attente de validation finale DIWA.	SELECTION_RECUE	8	5
+60	\N	2026-05-15 18:03:50.775745	\N	2026-05-15 18:03:50.775745	ac0dd986-3fa4-4f1b-beea-808305b0c6f7	CHAUFFEUR_EN_ROUTE	Chauffeur arrivé chez le client	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	15	5
+61	\N	2026-05-15 18:08:56.729495	\N	2026-05-15 18:08:56.729495	25ece943-9c9b-4778-9cda-b31aa42ce0a4	CHAUFFEUR_ARRIVE_CHEZ_CLIENT	Enlèvement validé par le client	VEHICULE_EN_TRANSIT	15	5
+62	\N	2026-05-15 18:09:11.609184	\N	2026-05-15 18:09:11.609184	7a59ceba-942b-4e92-bcff-f1a08ac4aac6	VEHICULE_EN_TRANSIT	Chauffeur a quitté le client, en route vers DIWA	VEHICULE_EN_TRANSIT	15	5
+63	\N	2026-05-15 18:09:15.689759	\N	2026-05-15 18:09:15.689759	e54d143d-2325-4a68-b83c-e9e66033af18	VEHICULE_EN_TRANSIT	Véhicule arrivé au centre DIWA	VEHICULE_RECU	15	5
+64	\N	2026-05-15 18:11:09.601278	\N	2026-05-15 18:11:09.601278	0e3bd70d-4e7c-4dd2-bfc5-41ec6bba533d	VEHICULE_RECU	Véhicule réceptionné au garage par le chauffeur	EN_RECEPTION	15	5
+65	\N	2026-05-15 18:12:19.405047	\N	2026-05-15 18:12:19.405047	da511d8a-6e94-4be4-b203-cd8b916076a9	EN_RECEPTION	Technicien assigné pour diagnostic : null null	EN_DIAGNOSTIC	9	5
+66	\N	2026-05-15 18:13:25.731424	\N	2026-05-15 18:13:25.731424	9d5682cf-cab6-4dc3-bd2b-d133dd02bf8a	EN_ENREGISTREMENT	Réception validée - Véhicule officiellement enregistré	EN_RECEPTION	9	3
+67	\N	2026-05-15 18:13:58.198344	\N	2026-05-15 18:13:58.198344	f94963e2-d64a-4620-8215-2e39444d3fc9	EN_RECEPTION	Technicien assigné pour diagnostic : null null	EN_DIAGNOSTIC	14	3
+68	\N	2026-05-15 18:17:26.848356	\N	2026-05-15 18:17:26.848356	0a3a162d-cd00-4cc3-bacc-533b3acb81a4	EN_DIAGNOSTIC	Génération du Pro Forma Technique (V1)	PROFORMA_V1	14	5
+69	\N	2026-05-15 18:18:31.828832	\N	2026-05-15 18:18:31.828832	0621cd0b-dbdc-478f-beb9-5709550b216d	EN_ATTENTE_CLIENT	Prix ajoutés - En attente validation client	EN_ATTENTE_CLIENT	9	5
+70	\N	2026-05-15 18:18:31.965733	\N	2026-05-15 18:18:31.965733	562a8981-698c-4e0b-8dce-a0a831f4c5e1	EN_ATTENTE_CLIENT	Pro Forma envoyé pour validation client	EN_ATTENTE_CLIENT	9	5
+71	\N	2026-05-15 18:22:27.536879	\N	2026-05-15 18:22:27.536879	27ef8ee2-c8d6-4077-a333-b77dc60b415e	SELECTION_RECUE	Pro Forma validé par le client. En attente de validation finale DIWA.	SELECTION_RECUE	8	5
 \.
 
 
@@ -2146,11 +2146,11 @@ COPY public.regle_exclusion (id, create_by, create_date, update_by, update_date,
 --
 
 COPY public.rendez_vous (id, create_by, create_date, update_by, update_date, uuid, date, statut, creneau_id, service_id, technicien_id, user_id, vehicule_id, description, details_specifiques, immatriculation, kilometrage, modele_vehicule, urgence, vin, heure_debut) FROM stdin;
-1	\N	2026-04-23 17:24:56.181966	\N	2026-05-22 13:47:16.409027	b921c9b3-5161-4a4b-8bd6-d878640ba6f0	\N	EN_ATTENTE	\N	1	\N	8	\N		Voyant allumÃ© sur le tableau de bord, ProblÃ¨me d'Ã©cran tactile ou GPS		0		MEDIUM		\N
+1	\N	2026-04-23 17:24:56.181966	\N	2026-05-22 13:47:16.409027	b921c9b3-5161-4a4b-8bd6-d878640ba6f0	\N	EN_ATTENTE	\N	1	\N	8	\N		Voyant allumé sur le tableau de bord, Problème d'écran tactile ou GPS		0		MEDIUM		\N
 5	\N	2026-04-24 09:33:09.560954	\N	2026-04-24 21:07:10.953011	08f68f0c-bec4-4b14-956a-e832dbe22157	\N	EN_ATTENTE	\N	1	\N	8	\N		Bruit suspect au roulage, Fuite de liquide (huile, eau)		0		LOW		\N
-6	\N	2026-04-24 14:49:44.953199	\N	2026-04-24 21:07:20.223611	a85147b0-6a05-4205-82e6-482390efca94	\N	EN_ATTENTE	\N	1	\N	8	\N		Perte de puissance moteur, ProblÃ¨me de freinage		0		MEDIUM		\N
-2	\N	2026-04-23 18:32:01.696404	\N	2026-04-26 06:53:48.463036	d5c858ed-240f-4231-96ef-64a340fbc15a	2026-04-22	CONFIRME	\N	4	1	8	\N		Bris de glace (pare-brise, vitres), RÃ©paration suite Ã  un choc		0		LOW		09:00
-7	\N	2026-04-24 18:31:57.467794	\N	2026-04-24 20:50:05.416257	b7da2c17-8001-4b38-b035-81701fc7b80a	\N	EN_ATTENTE	\N	1	\N	8	\N		Fuite de liquide (huile, eau), Bruit suspect au roulage, ProblÃ¨me de freinage, Perte de puissance moteur		0		HIGH		\N
+6	\N	2026-04-24 14:49:44.953199	\N	2026-04-24 21:07:20.223611	a85147b0-6a05-4205-82e6-482390efca94	\N	EN_ATTENTE	\N	1	\N	8	\N		Perte de puissance moteur, Problème de freinage		0		MEDIUM		\N
+2	\N	2026-04-23 18:32:01.696404	\N	2026-04-26 06:53:48.463036	d5c858ed-240f-4231-96ef-64a340fbc15a	2026-04-22	CONFIRME	\N	4	1	8	\N		Bris de glace (pare-brise, vitres), Réparation suite à un choc		0		LOW		09:00
+7	\N	2026-04-24 18:31:57.467794	\N	2026-04-24 20:50:05.416257	b7da2c17-8001-4b38-b035-81701fc7b80a	\N	EN_ATTENTE	\N	1	\N	8	\N		Fuite de liquide (huile, eau), Bruit suspect au roulage, Problème de freinage, Perte de puissance moteur		0		HIGH		\N
 \.
 
 
@@ -2177,11 +2177,11 @@ COPY public.roles (id, name) FROM stdin;
 --
 
 COPY public.servicesav (id, create_by, create_date, update_by, update_date, uuid, duree_estimee, libelle, description, prix_base) FROM stdin;
-1	\N	2026-04-23 17:24:31.690966	\N	2026-04-23 17:24:31.690966	dc4ba213-938f-445a-9d08-567b76335058	\N	MÃ©canique & Moteur	Diagnostic et rÃ©paration mÃ©canique lourde	0
-2	\N	2026-04-23 17:24:31.71012	\N	2026-04-23 17:24:31.71012	4f155e11-0757-4c15-81e5-4850ce0041eb	\N	Ã‰lectronique & Bord	RÃ©paration systÃ¨mes Ã©lectriques et informatiques	0
-3	\N	2026-04-23 17:24:31.717533	\N	2026-04-23 17:24:31.717533	1a50fa94-2405-4819-949f-7acc0de2ad7f	\N	Entretien & RÃ©vision	Maintenance pÃ©riodique certifiÃ©e	0
-4	\N	2026-04-23 17:24:31.726	\N	2026-04-23 17:24:31.726	562fae5a-5284-47ca-a728-058fc74f323d	\N	Carrosserie & EsthÃ©tique	Remise Ã  neuf extÃ©rieure et peinture	0
-5	\N	2026-04-23 17:24:31.734083	\N	2026-04-23 17:24:31.734083	09f12a55-84a7-4b3a-8d4d-8100746c0441	\N	PiÃ¨ces DÃ©tachÃ©es	Vente et installation de piÃ¨ces d'origine	0
+1	\N	2026-04-23 17:24:31.690966	\N	2026-04-23 17:24:31.690966	dc4ba213-938f-445a-9d08-567b76335058	\N	Mécanique & Moteur	Diagnostic et réparation mécanique lourde	0
+2	\N	2026-04-23 17:24:31.71012	\N	2026-04-23 17:24:31.71012	4f155e11-0757-4c15-81e5-4850ce0041eb	\N	Électronique & Bord	Réparation systèmes électriques et informatiques	0
+3	\N	2026-04-23 17:24:31.717533	\N	2026-04-23 17:24:31.717533	1a50fa94-2405-4819-949f-7acc0de2ad7f	\N	Entretien & Révision	Maintenance périodique certifiée	0
+4	\N	2026-04-23 17:24:31.726	\N	2026-04-23 17:24:31.726	562fae5a-5284-47ca-a728-058fc74f323d	\N	Carrosserie & Esthétique	Remise à neuf extérieure et peinture	0
+5	\N	2026-04-23 17:24:31.734083	\N	2026-04-23 17:24:31.734083	09f12a55-84a7-4b3a-8d4d-8100746c0441	\N	Pièces Détachées	Vente et installation de pièces d'origine	0
 \.
 
 
@@ -2190,8 +2190,8 @@ COPY public.servicesav (id, create_by, create_date, update_by, update_date, uuid
 --
 
 COPY public.technicien (id, create_by, create_date, update_by, update_date, uuid, actif, charge_travail_max, email, grade, nom, prenom, specialite, tel) FROM stdin;
-1	\N	2026-04-20 09:02:17.400215	\N	2026-04-20 09:02:17.400215	eb212178-d345-4923-8e19-f52d45789fe6	t	\N	\N	\N	Koffi	Ata	MÃ‰CANIQUE GÃ‰NÃ‰RALE	\N
-2	\N	2026-04-20 09:02:17.40965	\N	2026-04-20 09:02:17.40965	fc78756e-c7bd-4de2-b1b1-b61b4143d7d0	t	\N	\N	\N	Mensah	Paul	Ã‰LECTRONIQUE & DIAGNOSTIC	\N
+1	\N	2026-04-20 09:02:17.400215	\N	2026-04-20 09:02:17.400215	eb212178-d345-4923-8e19-f52d45789fe6	t	\N	\N	\N	Koffi	Ata	MÉCANIQUE GÉNÉRALE	\N
+2	\N	2026-04-20 09:02:17.40965	\N	2026-04-20 09:02:17.40965	fc78756e-c7bd-4de2-b1b1-b61b4143d7d0	t	\N	\N	\N	Mensah	Paul	ÉLECTRONIQUE & DIAGNOSTIC	\N
 3	\N	2026-04-20 09:02:17.413659	\N	2026-04-20 09:02:17.413659	2125d1e1-c131-4202-9873-6f1771adabe4	t	\N	\N	\N	Lawson	Eric	CLIMATISATION & FILTRAGE	\N
 \.
 
@@ -2247,11 +2247,11 @@ COPY public.users (id, create_by, create_date, update_by, update_date, uuid, ema
 --
 
 COPY public.vehicule (id, create_by, create_date, update_by, update_date, uuid, actif, annee, description, fichier_glb, marque, modele, prix_base, stock, image_principale, dossier360, fiche_technique, immatriculation, kilometrage_achat) FROM stdin;
-3	\N	2026-04-20 09:02:17.438003	\N	2026-04-21 14:25:32.105543	uuid-traverse	t	2026	Le confort amÃ©ricain pour toute la famille.	/models/chevrolet_traverse.glb	CHEVROLET	TRAVERSE	25000000	0	vehicules/images/315ca89f-6565-4dac-9237-5f3406b22050.png	\N	\N	\N	\N
-10	\N	2026-04-22 08:35:47.183953	\N	2026-04-23 11:43:23.908967	912985a2-f6a3-4e3e-81a8-4445616fae6e	t	2026		\N	MG	MG RX8	18500000	10	vehicules/images/3fa1ab36-1418-4484-b639-203ffc0725f5.png		\N	\N	\N
-9	\N	2026-04-20 15:42:31.517234	\N	2026-04-28 09:36:03.079133	ba3e530e-0fb0-442f-a21b-0b42de3898c8	t	2025		vehicules/5c1cb55e-0e77-48a5-b4db-dfe26286d495.glb	BAIC	BJ80	20000000	10	vehicules/images/3eee386f-6b8e-4fec-b07e-b318f2b6c5a8.png	bj80	\N	\N	\N
-11	\N	2026-04-22 08:54:55.863371	\N	2026-04-28 09:36:11.084069	f5b88151-5e6f-402e-bdd0-8b9d099796f0	t	2026		\N	BAIC	BJ60	50000000	40	vehicules/images/c28282ae-699b-4cfc-83d2-aae22df63fd3.png		\N	\N	\N
-12	\N	2026-05-04 12:02:24.981379	\N	2026-05-05 10:13:46.746303	d03d1138-ea0e-4b4c-a5b3-ba6245f610dd	t	2025		\N	ISUZU	MU-X	0	5	vehicules/images/ffcdde81-25f7-4f6c-afe7-225f25234739.png		vehicules/pdf/e1236e89-1d5c-44c4-b0af-172bb22a3628.pdf	\N	\N
+3	\N	2026-04-20 09:02:17.438003	\N	2026-04-21 14:25:32.105543	uuid-traverse	t	2026	Le confort américain pour toute la famille.	/models/chevrolet_traverse.glb	CHEVROLET	TRAVERSE	25000000	0	vehicules/images/315ca89f-6565-4dac-9237-5f3406b22050.webp	\N	\N	\N	\N
+10	\N	2026-04-22 08:35:47.183953	\N	2026-04-23 11:43:23.908967	912985a2-f6a3-4e3e-81a8-4445616fae6e	t	2026		\N	MG	MG RX8	18500000	10	vehicules/images/3fa1ab36-1418-4484-b639-203ffc0725f5.webp		\N	\N	\N
+9	\N	2026-04-20 15:42:31.517234	\N	2026-04-28 09:36:03.079133	ba3e530e-0fb0-442f-a21b-0b42de3898c8	t	2025		vehicules/5c1cb55e-0e77-48a5-b4db-dfe26286d495.glb	BAIC	BJ80	20000000	10	vehicules/images/3eee386f-6b8e-4fec-b07e-b318f2b6c5a8.webp	bj80	\N	\N	\N
+11	\N	2026-04-22 08:54:55.863371	\N	2026-04-28 09:36:11.084069	f5b88151-5e6f-402e-bdd0-8b9d099796f0	t	2026		\N	BAIC	BJ60	50000000	40	vehicules/images/c28282ae-699b-4cfc-83d2-aae22df63fd3.webp		\N	\N	\N
+12	\N	2026-05-04 12:02:24.981379	\N	2026-05-05 10:13:46.746303	d03d1138-ea0e-4b4c-a5b3-ba6245f610dd	t	2025		\N	ISUZU	MU-X	0	5	vehicules/images/ffcdde81-25f7-4f6c-afe7-225f25234739.webp		vehicules/pdf/e1236e89-1d5c-44c4-b0af-172bb22a3628.pdf	\N	\N
 \.
 
 
@@ -2262,11 +2262,11 @@ COPY public.vehicule (id, create_by, create_date, update_by, update_date, uuid, 
 COPY public.vehicule_couleurs (vehicule_id, couleur) FROM stdin;
 9	#000000
 9	#a8a4a4
-12	{"hex":"#a32020","name":"Red Spinal Mica","image":"vehicules/images/7bce9015-ceed-42df-b8fa-6e0b28ca9e6e.png"}
-12	{"hex":"#5a5e60","name":"Galena Gray","image":"vehicules/images/0ddd4cd5-35a3-4538-9f55-9d8b8b9d4495.png"}
-12	{"hex":"#c7c9cc","name":"Silver Metallic","image":"vehicules/images/f71c381f-8c3c-413d-82df-c1e36f8642d4.png"}
-12	{"hex":"#2f4f6f","name":"Nautilus Blue","image":"vehicules/images/706a80ff-5212-44fd-a888-1ac4764eda80.png"}
-12	{"hex":"#0f0f10","name":"Black Mica","image":"vehicules/images/4925a5d1-9215-4cb7-98a9-faf0a364117b.png"}
+12	{"hex":"#a32020","name":"Red Spinal Mica","image":"vehicules/images/7bce9015-ceed-42df-b8fa-6e0b28ca9e6e.webp"}
+12	{"hex":"#5a5e60","name":"Galena Gray","image":"vehicules/images/0ddd4cd5-35a3-4538-9f55-9d8b8b9d4495.webp"}
+12	{"hex":"#c7c9cc","name":"Silver Metallic","image":"vehicules/images/f71c381f-8c3c-413d-82df-c1e36f8642d4.webp"}
+12	{"hex":"#2f4f6f","name":"Nautilus Blue","image":"vehicules/images/706a80ff-5212-44fd-a888-1ac4764eda80.webp"}
+12	{"hex":"#0f0f10","name":"Black Mica","image":"vehicules/images/4925a5d1-9215-4cb7-98a9-faf0a364117b.webp"}
 \.
 
 

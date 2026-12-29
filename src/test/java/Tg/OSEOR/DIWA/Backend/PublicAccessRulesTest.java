@@ -3,6 +3,7 @@ package Tg.OSEOR.DIWA.Backend;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 import org.junit.jupiter.api.DisplayName;
@@ -83,5 +84,17 @@ class PublicAccessRulesTest {
         mockMvc.perform(post("/api/v1/creneaux/plages")
                 .contentType(MediaType.APPLICATION_JSON).content("{}"))
                 .andExpect(status().isOk());
+        mockMvc.perform(put("/api/v1/creneaux/plages/1")
+                .contentType(MediaType.APPLICATION_JSON).content("{}"))
+                .andExpect(status().isOk());
+    }
+
+    @Test
+    @WithMockUser(roles = "CLIENT")
+    @DisplayName("Client connecté → ne peut pas modifier une plage horaire")
+    void clientNePeutPasModifierUnePlage() throws Exception {
+        mockMvc.perform(put("/api/v1/creneaux/plages/1")
+                .contentType(MediaType.APPLICATION_JSON).content("{}"))
+                .andExpect(status().isForbidden());
     }
 }
