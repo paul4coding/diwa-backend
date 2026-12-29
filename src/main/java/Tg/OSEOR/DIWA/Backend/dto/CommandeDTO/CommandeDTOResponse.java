@@ -10,6 +10,9 @@ public class CommandeDTOResponse {
     private String statut;
     private Double prixTotalTTC;
     private Long userId;
+    private String clientNom;
+    private String clientEmail;
+    private String clientTelephone;
     
     private List<LigneDeCommandeDTOResponse> lignes;
     
@@ -17,6 +20,15 @@ public class CommandeDTOResponse {
     private LocalDateTime updateDate;
 
     public CommandeDTOResponse() {}
+
+    public String getClientNom() { return clientNom; }
+    public void setClientNom(String clientNom) { this.clientNom = clientNom; }
+
+    public String getClientEmail() { return clientEmail; }
+    public void setClientEmail(String clientEmail) { this.clientEmail = clientEmail; }
+
+    public String getClientTelephone() { return clientTelephone; }
+    public void setClientTelephone(String clientTelephone) { this.clientTelephone = clientTelephone; }
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

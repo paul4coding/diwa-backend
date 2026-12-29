@@ -3,6 +3,7 @@ package Tg.OSEOR.DIWA.Backend.mappers;
 import org.springframework.stereotype.Component;
 import java.util.stream.Collectors;
 import java.util.List;
+import java.util.Objects;
 import Tg.OSEOR.DIWA.Backend.dto.CommandeDTO.*;
 import Tg.OSEOR.DIWA.Backend.entity.*;
 import Tg.OSEOR.DIWA.Backend.entity.enums.TypeLigneCommande;
@@ -36,6 +37,10 @@ public class CommandeMapper {
         
         if (entity.getUser() != null) {
             dto.setUserId(entity.getUser().getId());
+            dto.setClientNom((Objects.toString(entity.getUser().getPrenom(), "") + " "
+                + Objects.toString(entity.getUser().getNom(), "")).trim());
+            dto.setClientEmail(entity.getUser().getEmail());
+            dto.setClientTelephone(entity.getUser().getTelephone());
         }
         
         if (lignes != null) {
@@ -73,7 +78,9 @@ public class CommandeMapper {
             pieceRepo.findById(entity.getReferenceId()).ifPresent(piece -> {
                 dto.setLibelleArticle("Pièce: " + piece.getNom() + " (Ref: " + piece.getReference() + ")");
                 dto.setPrixUnitaireCalcule(piece.getPrixUnitaire());
-                dto.setSousTotal(piece.getPrixUnitaire() * entity.getQuantite());
+                if (piece.getPrixUnitaire() != null) {
+                    dto.setSousTotal(piece.getPrixUnitaire() * entity.getQuantite());
+                }
             });
         }
         

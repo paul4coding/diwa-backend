@@ -3,6 +3,7 @@ package Tg.OSEOR.DIWA.Backend.controller;
 import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import Tg.OSEOR.DIWA.Backend.dto.CreneauHoraireDTO.CreneauHoraireDTORequest;
 import Tg.OSEOR.DIWA.Backend.dto.CreneauHoraireDTO.CreneauHoraireDTOResponse;
@@ -21,6 +22,7 @@ public class CreneauHoraireController {
     }
 
     @PostMapping("/save")
+    @PreAuthorize("hasAnyRole('ADMIN', 'RECEPTIONNISTE')")
     public ResponseEntity<BaseResponse<CreneauHoraireDTOResponse>> create(
         @Valid @RequestBody CreneauHoraireDTORequest request) {
         CreneauHoraireDTOResponse data = creneauService.create(request);
@@ -54,6 +56,7 @@ public class CreneauHoraireController {
     }
 
     @PutMapping("/update/{id}")
+    @PreAuthorize("hasAnyRole('ADMIN', 'RECEPTIONNISTE')")
     public ResponseEntity<BaseResponse<CreneauHoraireDTOResponse>> update(
         @PathVariable Long id, 
         @Valid @RequestBody CreneauHoraireDTORequest request) {
@@ -64,6 +67,7 @@ public class CreneauHoraireController {
     }
 
     @DeleteMapping("/delete/{id}")
+    @PreAuthorize("hasAnyRole('ADMIN', 'RECEPTIONNISTE')")
     public ResponseEntity<BaseResponse<Void>> delete(@PathVariable Long id) {
         creneauService.delete(id);
         BaseResponse<Void> response = new BaseResponse<>(200, 

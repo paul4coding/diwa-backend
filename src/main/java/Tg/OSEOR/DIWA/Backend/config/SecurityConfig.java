@@ -91,8 +91,10 @@ public class SecurityConfig {
 				auth.requestMatchers("/api/auth/**", "/error", "/favicon.ico", "/uploads/**", "/api/contact/**", "/ws/**", "/ws-atelier/**").permitAll()
 					.requestMatchers("/swagger-ui/**", "/swagger-ui.html", "/v3/api-docs/**", "/v3/api-docs", "/swagger-resources/**", "/webjars/**").permitAll()
 					.requestMatchers("/api/v1/vehicules/**", "/api/v1/pieces-detachees/**", "/api/v1/categories-pieces/**").permitAll()
-					.requestMatchers("/api/v1/motorisations/**", "/api/v1/finitions/**", "/api/v1/options-vehicules/**").permitAll()
+					.requestMatchers("/api/v1/motorisations/**", "/api/v1/finitions/**", "/api/v1/options-vehicule/**").permitAll()
 					.requestMatchers("/api/v1/cms/**").permitAll()
+					// Prise de rendez-vous : consultation publique, écriture réservée (voir les contrôleurs)
+					.requestMatchers(org.springframework.http.HttpMethod.GET, "/api/v1/servicesav/**", "/api/v1/creneaux/disponibles").permitAll()
 					.anyRequest().authenticated()
 			);
 

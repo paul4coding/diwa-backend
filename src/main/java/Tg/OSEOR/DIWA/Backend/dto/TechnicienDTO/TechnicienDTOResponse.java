@@ -6,6 +6,10 @@ public class TechnicienDTOResponse {
     private Long id;
     private String uuid;
     private String nom;
+    private String prenom;
+    private String email;
+    private String tel;
+    private Boolean actif;
     private String specialite;
     private String grade;
     private Integer chargeTravailMax;
@@ -13,6 +17,18 @@ public class TechnicienDTOResponse {
     private LocalDateTime updateDate;
 
     public TechnicienDTOResponse() {}
+
+    public String getPrenom() { return prenom; }
+    public void setPrenom(String prenom) { this.prenom = prenom; }
+
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+
+    public String getTel() { return tel; }
+    public void setTel(String tel) { this.tel = tel; }
+
+    public Boolean getActif() { return actif; }
+    public void setActif(Boolean actif) { this.actif = actif; }
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

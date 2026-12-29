@@ -3,6 +3,7 @@ package Tg.OSEOR.DIWA.Backend.controller;
 import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import Tg.OSEOR.DIWA.Backend.dto.ServiceSAVDTO.ServiceSAVDTORequest;
 import Tg.OSEOR.DIWA.Backend.dto.ServiceSAVDTO.ServiceSAVDTOResponse;
@@ -21,6 +22,7 @@ public class ServiceSAVController {
     }
 
     @PostMapping("/save")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<BaseResponse<ServiceSAVDTOResponse>> create(
         @Valid @RequestBody ServiceSAVDTORequest request) {
         ServiceSAVDTOResponse data = serviceSAVService.create(request);
@@ -46,6 +48,7 @@ public class ServiceSAVController {
     }
 
     @PutMapping("/update/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<BaseResponse<ServiceSAVDTOResponse>> update(
         @PathVariable Long id, 
         @Valid @RequestBody ServiceSAVDTORequest request) {
@@ -56,6 +59,7 @@ public class ServiceSAVController {
     }
 
     @DeleteMapping("/delete/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<BaseResponse<Void>> delete(@PathVariable Long id) {
         serviceSAVService.delete(id);
         BaseResponse<Void> response = new BaseResponse<>(200, 

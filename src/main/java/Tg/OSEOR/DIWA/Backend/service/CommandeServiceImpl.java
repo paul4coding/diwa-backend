@@ -79,7 +79,7 @@ public class CommandeServiceImpl implements CommandeService {
 
     @Override
     public CommandeDTOResponse getMyCart(String userEmail) {
-        User user = userRepo.findByEmail(userEmail)
+        User user = userRepo.findByIdentifier(userEmail)
             .orElseThrow(() -> new RuntimeException("Utilisateur non trouvé"));
             
         Commande cart = findOrCreateActiveCart(user);
@@ -92,7 +92,7 @@ public class CommandeServiceImpl implements CommandeService {
 
     @Override
     public CommandeDTOResponse addToCart(String userEmail, LigneDeCommandeDTORequest request) {
-        User user = userRepo.findByEmail(userEmail)
+        User user = userRepo.findByIdentifier(userEmail)
             .orElseThrow(() -> new RuntimeException("Utilisateur non trouvé"));
             
         Commande cart = findOrCreateActiveCart(user);
@@ -121,7 +121,7 @@ public class CommandeServiceImpl implements CommandeService {
 
     @Override
     public CommandeDTOResponse removeFromCart(String userEmail, Long ligneId) {
-        User user = userRepo.findByEmail(userEmail)
+        User user = userRepo.findByIdentifier(userEmail)
             .orElseThrow(() -> new RuntimeException("Utilisateur non trouvé"));
             
         Commande cart = findOrCreateActiveCart(user);
@@ -145,7 +145,7 @@ public class CommandeServiceImpl implements CommandeService {
 
     @Override
     public CommandeDTOResponse checkout(String userEmail) {
-        User user = userRepo.findByEmail(userEmail)
+        User user = userRepo.findByIdentifier(userEmail)
             .orElseThrow(() -> new RuntimeException("Utilisateur non trouvé"));
             
         Commande cart = findOrCreateActiveCart(user);
@@ -158,7 +158,8 @@ public class CommandeServiceImpl implements CommandeService {
         }
         
         recalculateCartTotal(cart);
-        cart.setStatut(StatutCommande.PAYE); // Validation de la commande (checkout -> Payé ou En préparation selon le flux)
+        // Aucun paiement en ligne (prix sur devis) : la commande est à traiter, pas payée
+        cart.setStatut(StatutCommande.EN_PREPARATION);
         cart.setDateCommande(LocalDateTime.now());
         commandeRepo.save(cart);
         
@@ -167,7 +168,7 @@ public class CommandeServiceImpl implements CommandeService {
 
     @Override
     public List<CommandeDTOResponse> getMyOrdersHistory(String userEmail) {
-        User user = userRepo.findByEmail(userEmail)
+        User user = userRepo.findByIdentifier(userEmail)
             .orElseThrow(() -> new RuntimeException("Utilisateur non trouvé"));
             
         return commandeRepo.findAll().stream()
@@ -185,6 +186,7 @@ public class CommandeServiceImpl implements CommandeService {
     @Override
     public List<CommandeDTOResponse> listAll() {
         return commandeRepo.findAllWithEverything().stream()
+            .filter(c -> c.getStatut() != StatutCommande.PANIER)
             .map(c -> mapper.toResponse(c, new java.util.ArrayList<>(c.getLignes())))
             .collect(Collectors.toList());
     }
